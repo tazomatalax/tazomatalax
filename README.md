@@ -5,7 +5,7 @@ Bioprocess engineering at the [Bioeconomy Science Institute](https://www.bioecon
 - **Bioprocess digital twins:** Streaming reactor data into ML pipelines for live monitoring, simulation, and process control.
 - **Reactor control & instrumentation:** Open control platforms, embedded firmware, and custom lab hardware.
 - **Code-driven engineering:** Parametric CAD, [plant-design-as-code](https://github.com/tazomatalax/agentic-plant-design), and AI-assisted engineering workflows.
-- **Side projects:** Mobile lab utilities ([Reactory, a TFF monitoring app](https://play.google.com/store/apps/details?id=com.reactory.tff)), [self-hosted infrastructure](https://github.com/tazomatalax/homelab-command-center), and agent tooling.
+- **Side projects:** Mobile lab utilities ([Reactory, a TFF monitoring app](https://play.google.com/store/apps/details?id=com.reactory.tff)), a multi-site self-hosted homelab (Docker, Pi-hole, Authelia, Home Assistant, Traefik), and agent tooling.
 
 ### Stack
 
