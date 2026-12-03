@@ -1,33 +1,15 @@
+## Taz
 
-Technologist at [Scion Research](https://www.scionresearch.com/), working on the intersection of **biotechnology, digital twins, and hardware systems**.  
-I enjoy designing tools that bridge biology, engineering, and software — from **bioreactor control systems** to **IoT sensor networks** and **automation workflows**.  
+Bioprocess engineering at the [Bioeconomy Science Institute](https://www.bioeconomyscience.co.nz/) (formerly Scion) in New Zealand. I build full-stack tools for fermentation and lab automation, from embedded hardware and control software to ML digital twins and real-time process data.
 
----
+### What I work on
 
-##  What I'm Working On
--  **AI-assisted bioreactor control systems** for portable and scalable experimentation.  
--  **Bioeconomy innovation**: exploring new feedstocks for sustainable materials.  
--  **Digital Twin platforms**: integrating sensors, SQL/Grafana data, and real-time analytics.  
--  **Side projects**:   
-  - Home Assistant automations for smart family life (like chore tracking dashboards).
-  - SaaS development
-  - AI Tools
-  - Homelab Engineering
+- **Bioprocess digital twins:** Streaming reactor data into ML pipelines for live monitoring and process control.
+- **Reactor control & instrumentation:** Open control platforms, embedded firmware, and custom lab hardware.
+- **Code-driven engineering:** Parametric CAD, process-design-as-code, and AI-assisted engineering workflows.
+- **Side projects:** Mobile lab utilities, self-hosted infrastructure, and agent tooling.
 
----
+### Stack
 
-##  Tech & Tools
-- **Languages:** Python, JavaScript/TypeScript, Shell (zsh), a bit of C/C++ for microcontrollers.  
-- **Platforms:** Raspberry Pi, ESP32, microcontrollers, containerized services.  
-- **Other Interests:** Modbus/PLC integration, AI-assisted knowledge management, and low-cost sensor hardware.  
-
----
-
-##  Current Themes
-- Making **scientific experimentation more portable, affordable, and transparent**.  
-- Building **interfaces that make data useful in real-time**, not just after the fact.  
-- Combining **biology + hardware + software** in creative ways.  
-
----
-
-*Always exploring the boundary where science meets engineering — and making it practical.*
+- **Languages:** Python, TypeScript, C/C++, Dart/Flutter, Rust
+- **Domains:** Embedded & industrial I/O, Linux, self-hosted infra
